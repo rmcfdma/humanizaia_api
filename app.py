@@ -259,4 +259,5 @@ def build_prompt(config):
         {estilo}
         """
 
+
     return prompt_principal
